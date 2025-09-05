@@ -29,16 +29,16 @@
 - Learn about software architecture (research the topic / examples)
 ## Agenda
 ### Month 1 - 2
-Learn systems programming 
-Learn to create malware with C
-Try to complete a box on HTB every week
-Tackle a subject in HTB once a week
+- Learn systems programming
+- Learn to create malware with C
+- Try to complete a box on HTB every week
+- Tackle a subject in HTB once a week
 ### Month 3 - 4
-Learn about SIEM tools and implement them into my homelab
-Learn about system hardening techniques
-Learn about using cloud platforms (besides VMs/VPS)
-Understand the implementation of cryptography in the modern age and create an example of it
-Continue education in HTB
+- Learn about SIEM tools and implement them into my homelab
+- Learn about system hardening techniques
+- Learn about using cloud platforms (besides VMs/VPS)
+- Understand the implementation of cryptography in the modern age and create an example of it
+- Continue education in HTB
 ### Month 5 - 6
-Finish up the HTB certificate education then take the exam
-Continue research from Months 3-4 that may be lacking or anything else of interest
+- Finish up the HTB certificate education then take the exam
+- Continue research from Months 3-4 that may be lacking or anything else of interest
