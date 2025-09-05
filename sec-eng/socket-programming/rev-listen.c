@@ -1,0 +1,4 @@
+/*
+Write a reverse shell
+Listen for incoming connections which should be connection with shell from target
+*/
